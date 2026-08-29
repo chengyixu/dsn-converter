@@ -191,3 +191,8 @@ bun test tests/dsn-pcb/parse-dsn-pcb.test.ts
 
 - Built with [Bun](https://bun.sh)
 - Uses [tscircuit](https://github.com/tscircuit/tscircuit)
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
